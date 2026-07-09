@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simo.App</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<!-- Added 'loading' class to prevent scrolling during intro -->
+<body class="loading">
+
+    <!-- --- PRELOADER OVERLAY --- -->
+    <div id="preloader">
+        <div class="loader-diamond"></div>
+    </div>
+
+    <!-- FIXED NAVIGATION & THEME SWITCHER BAR -->
+    <div class="nav-container">
+        <button class="hamburger-btn" id="menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav">
+            <ul>
+                <a href="#home"><li>HOME</li></a>
+                <a href="#about"><li>ABOUT</li></a>
+                <a href="#experience"><li>EXPERIENCE</li></a>
+                <a href="#skill"><li>MY SKILLS</li></a>
+                <a href="#contact"><li>CONTACT ME</li></a>
+            </ul>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+            <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+    </div>
+
+    <!-- The 3D Diamond Logo floats independently using fixed positioning -->
+    <div class="logo"></div>
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+        <h1 class="fade-in">SIMO.APP</h1>
+        <div class="select fade-in">
+            <h3 id="front">FRONT-END</h3>
+            <div class="logo-placeholder"></div>
+            <h3>DEVELOPER</h3>
+        </div>
+        <a href="#project">
+            <button>SEE MY PROJECTS</button>
+        </a>
+    </div>
+
+    <!-- ABOUT ME SECTION -->
+    <div class="abt reveal" id="about">
+        <div class="abt-container">
+            <p>ABOUT ME</p>
+            <div class="abt-me">
+                <div class="about-logo-space"></div>
+                <div class="about-text-space">
+                    <p style="position: static; font-size: 1.2rem; color: var(--text-muted); white-space: normal; margin: 0;">
+                        Hi, My name is Simon Haftom. I am a passionate <br> web developer. I have been developing websites
+                        for a long time since I was 14. Now I am 17, deep in the coding world.[cite: 1]
+                        <br><br>
+                        Let's create a high-quality web world together!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXPERIENCE SECTION -->
+    <div class="experiance reveal" id="experience">
+        <p id="experiance-title">MY EXPERIENCE</p>
+
+        <div class="exp-center-wrapper">
+            <!-- Left Side Column -->
+            <div class="exp-column">
+                <div class="exp-card">
+                    <div class="dai1">
+                        <h3>3+</h3>
+                    </div>
+                    <div class="box">
+                        <h2>Years of Coding</h2>
+                    </div>
+                </div>
+
+                <div class="exp-card">
+                    <div class="dai1">
+                        <h3>
+                            <svg width="40px" height="40px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8.5 19H15.5C17.83 19 19 17.83 19 15.5V8.5C19 6.17 17.83 5 15.5 5H8.5C6.17 5 5 6.17 5 8.5V15.5C5 17.83 6.17 19 8.5 19Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M16 2H8" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M16 22H8" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M11.5 9.5V12.5H14.5" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </h3>
+                    </div>
+                    <div class="box">
+                        <h2>Fast Time Submit</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Central gap space reserved for flying diamond layout rules -->
+            <div class="exp-center-logo-space"></div>
+
+            <!-- Right Side Column -->
+            <div class="exp-column">
+                <div class="exp-card row-reverse">
+                    <div class="dai2">
+                        <svg width="40px" height="40px" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M678.584675 765.172506v157.995691l75.697852 31.505938V723.768586a429.379161 429.379161 0 0 1-75.697852 41.40392zM269.717473 723.768586V953.098138l75.697852-31.505938v-156.419694a429.309162 429.309162 0 0 1-75.697852-41.40392zM511.999 798.78444a428.955162 428.955162 0 0 1-105.993793-13.241974v238.457534L511.999 979.886086 617.992793 1023.998V785.542466A429.025162 429.025162 0 0 1 511.999 798.78444zM511.999 0C308.479398 0 142.903721 165.575677 142.903721 369.097279S308.479398 738.192558 511.999 738.192558s369.097279-165.575677 369.097279-369.097279S715.520602 0 511.999 0z m0 660.198711c-161.345685 0-292.611428-131.265744-292.611428-292.611429 0-161.347685 131.265744-292.613428 292.611428-292.613428s292.611428 131.265744 292.611428 292.613428c0 161.347685-131.263744 292.611428-292.611428 292.611429zM511.999 135.563735c-127.93575 0-232.021547 104.083797-232.021547 232.023547S384.06325 599.606829 511.999 599.606829s232.021547-104.083797 232.021547-232.021547c0-127.93775-104.083797-232.021547-232.021547-232.021547zM607.360814 502.999018L511.999 452.865115 416.639186 502.999018l18.211965-106.183793-77.14785-75.199853 106.617792-15.49397L511.999 209.509591l47.679907 96.611811 106.617792 15.49397-77.14785 75.199853 18.211965 106.183793z" />
+                        </svg>
+                    </div>
+                    <div class="box2">
+                        <h2>High Quality Web</h2>
+                    </div>
+                </div>
+
+                <div class="exp-card row-reverse">
+                    <div class="dai2">
+                        <h3 class="ui-ux-text">UI/UX</h3>
+                    </div>
+                    <div class="box2">
+                        <h2>Design Systems</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MY SKILLS SECTION -->
+    <div class="my-skill reveal" id="skill">
+        <p id="skill-title">MY SKILLS</p>
+
+        <div class="skills-layout-container">
+            <div class="skills-wrapper">
+                <!-- HTML Skill -->
+                <div class="skill-html">
+                    <div class="skill-item" id="html-code">
+                        <div class="skilldai">
+                            <svg width="20px" height="20px" viewBox="0 0 24 24" fill="#e34f26">
+                                <path d="M1.5 0h21l-1.9 21.2L12 24l-8.6-2.8L1.5 0zm17.3 5.6H5.2l.4 4.5h11.2l-.4 4.4-4.4 1.2-4.4-1.2-.2-3H3l.5 6.1L12 20.3l8.5-2.7.8-12z" />
+                            </svg>
+                        </div>
+                        <div class="skill-box">
+                            <div class="skill-meta">
+                                <h2>HTML</h2>
+                                <span class="percent-label">100%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS Skill -->
+                <div class="skill-css">
+                    <div class="skill-item" id="css-code">
+                        <div class="skilldai">
+                            <svg width="20px" height="20px" viewBox="0 0 24 24" fill="#1572b6">
+                                <path d="M1.5 0h21l-1.9 21.2L12 24l-8.6-2.8L1.5 0zm17.2 5.6H5.2l.3 3.4h11.3l-.3 3.3-4.5 1.2-4.5-1.2-.3-3H3.8l.5 5.2 7.7 2.1 7.7-2.1.8-8.9z" />
+                            </svg>
+                        </div>
+                        <div class="skill-box">
+                            <div class="skill-meta">
+                                <h2>CSS3</h2>
+                                <span class="percent-label">100%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JS Skill -->
+                <div class="skill-js">
+                    <div class="skill-item" id="js-code">
+                        <div class="skilldai">
+                            <svg width="30px" height="30px" viewBox="0 0 24 24" fill="#f7df1e">
+                                <path d="M0 0h24v24H0V0zm19.5 17.2c-.7-.4-1.1-.7-1.1-1.2 0-.5.4-.8.9-.8.5 0 .9.3 1.2.7l1.9-1.2c-.6-1-1.6-1.7-3-1.7-1.9 0-3.3 1.3-3.3 3.1 0 1.9 1.2 2.6 2.8 3.3.8.3 1.5.6 1.5 1.2 0 .6-.5.9-1.2.9-.8 0-1.4-.4-1.8-1.1l-1.9 1.1c.7 1.3 2 2.1 3.7 2.1 2.2 0 3.6-1.2 3.6-3.2-.1-1.7-1.1-2.5-2.8-3.2zM12.4 18v-5.2h-2.2v5.3c0 1.2-.5 1.8-1.6 1.8-1 0-1.5-.5-1.5-1.5v-5.6H4.9v5.8c0 2.4 1.4 3.7 3.7 3.7 2.3 0 3.8-1.3 3.8-4.3z" />
+                            </svg>
+                        </div>
+                        <div class="skill-box">
+                            <div class="skill-meta">
+                                <h2>JavaScript</h2>
+                                <span class="percent-label">98%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 98%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- React Skill -->
+                <div class="skill-react">
+                    <div class="skill-item" id="react-code">
+                        <div class="skilldai">
+                            <svg width="34px" height="34px" viewBox="0 0 24 24" fill="#00d8ff">
+                                <path d="M24 12c0 1.2-.8 2.3-2.1 3.2-1.6 1.1-3.9 1.9-6.5 2.2 1.3 2.1 2.3 3.9 2.7 5.1.4 1.1.2 1.9-.5 2.4-.4.3-.9.4-1.4.4-.7 0-1.5-.4-2.4-1.3-1.9-1.9-3.9-5-5.6-8.5-1.8 3.5-3.8 6.5-5.6 8.5-.9.9-1.7 1.3-2.4 1.3-.5 0-1-.1-1.4-.4-.7-.5-.9-1.3-.5-2.4.4-1.2 1.4-3 2.7-5.1-2.6-.3-4.9-1.1-6.5-2.2C.8 14.3 0 13.2 0 12c0-1.2.8-2.3 2.1-3.2 1.6-1.1 3.9-1.9 6.5-2.2-1.3-2.1-2.3-3.9-2.7-5.1-.4-1.1-.2-1.9.5-2.4.7-.5 1.8-.4 3.8 1.6 1.9 1.9 3.9 5 5.6 8.5 1.8-3.5 3.8-6.5 5.6-8.5 2-2 3.1-2.1 3.8-1.6.7.5.9 1.3.5 2.4-.4 1.2-1.4 3-2.7 5.1 2.6.3 4.9 1.1 6.5 2.2 1.3.9 2.1 2 2.1 3.2zM12 9c-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3-1.3-3-3-3z" />
+                            </svg>
+                        </div>
+                        <div class="skill-box">
+                            <div class="skill-meta">
+                                <h2>React</h2>
+                                <span class="percent-label">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-logo-space"></div>
+        </div>
+    </div>
+
+    <!-- MY PROJECTS -->
+    <div class="projects" id="project">
+        <p id="contact-title">MY PROJECTS</p>
+        <div class="projects-container">
+            <!-- ROW 1 -->
+            <div class="list-1">
+                <div class="project-items-1">
+                    <div class="image-1"></div>
+                    <div class="text"></div>
+                    <a href="#"><button>Live View</button></a>
+                </div>
+                <div class="project-items-2">
+                    <div class="image-2"></div>
+                    <div class="text"></div>
+                    <a href="#"><button>Live View</button></a>
+                </div>
+            </div>
+    
+            <!-- ROW 2 -->
+            <div class="list-1">
+                <div class="project-items-1">
+                    <div class="image-1"></div>
+                    <div class="text"></div>
+                    <a href="#"><button>Live View</button></a>
+                </div>
+                <div class="project-items-2">
+                    <div class="image-2"></div>
+                    <div class="text"></div>
+                    <a href="#"><button>Live View</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT & FOOTER SECTION -->
+    <div class="contact reveal" id="contact">
+        <p id="contact-title">CONTACT ME</p>
+        <center>
+            <form class="container" id="contactForm">
+                <div class="whole">
+                    <input type="text" placeholder="Full-Name" required><br><br>
+                    <input type="email" placeholder="Email" required><br><br>
+                </div>
+                <div class="group">
+                    <div class="phone-dropdown-wrapper">
+                        <select id="phoneCode" required>
+                            <option value="+251">🇪🇹 +251 (ET)</option>
+                            <option value="+1">🇺🇸 +1 (US)</option>
+                            <option value="+44">🇬🇧 +44 (UK)</option>
+                            <option value="+91">🇮🇳 +91 (IN)</option>
+                            <option value="+971">🇦🇪 +971 (AE)</option>
+                            <option value="+254">🇰🇪 +254 (KE)</option>
+                        </select>
+                        <input type="number" placeholder="Phone-Number" required id="phoneInput">
+                    </div>
+                    <select id="countrySelect" required>
+                        <option value="" disabled selected hidden>Select Country</option>
+                        <option value="Ethiopia">🇪🇹 Ethiopia</option>
+                        <option value="United States">🇺🇸 United States</option>
+                        <option value="United Kingdom">🇬🇧 United Kingdom</option>
+                        <option value="India">🇮🇳 India</option>
+                        <option value="United Arab Emirates">🇦🇪 UAE</option>
+                        <option value="Kenya">🇰🇪 Kenya</option>
+                    </select>
+                </div>
+                <textarea placeholder="Type your message" required id="msg"></textarea><br><br>
+                <button type="submit" id="btn">SEND</button>
+            </form>
+        </center>
+
+        <!-- NATIVE SYSTEM DIALOG POPUP MODAL -->
+        <div id="popupModal" class="custom-modal">
+            <div class="modal-content">
+                <h3>Thank you!</h3>
+                <p>We will respond quickly.</p>
+                <button id="closeModalBtn">Okay</button>
+            </div>
+        </div>
+
+        <!-- FLOATING LEFT SIDE SOCIAL MEDIA HUB -->
+        <div class="social-media"px;">
+            <a href="https://instagram.com/su.me.ga" target="_blank" aria-label="Instagram">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://www.tiktok.com/@simonhaftom3" target="_blank" aria-label="TikTok">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+            </a>
+            <a href="https://t.me/SUMEGA77" target="_blank" aria-label="Telegram">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </a>
+            <a href="mailto:sumegaman55@gmail.com" aria-label="Email">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+        </div>
+
+        <footer style="color: var(--text-color); text-align: center; padding-top: 20px;">Simo.App &copy; All rights reserved</footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
